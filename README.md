@@ -92,14 +92,13 @@ print(me.currently)
 - 🎓 **Cisco** certifications: Networking Basics · Introduction to Modern AI · Introduction to Data Science
 
 ---
-
 ## Activity
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Prathmesh-30&theme=github-compact&hide_border=true&bg_color=0d1117&color=00ff88&line=00ff88&point=ffffff" />
+<img src="https://ghchart.rshah.org/00ff88/Prathmesh-30" alt="Contribution chart" width="95%"/>
 
-<br/>
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prathmesh-30/Prathmesh-30/output/github-snake-dark.svg"/>
@@ -107,7 +106,6 @@ print(me.currently)
 </picture>
 
 </div>
-
 ---
 
 <div align="center">
