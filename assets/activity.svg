@@ -17,7 +17,7 @@
     <text x="32" y="48" fill="#8b949e">$ status --now</text>
     <text x="32" y="82" fill="#c9d1d9">building   <tspan fill="#00ff88">full-stack apps (MERN)</tspan></text>
     <text x="32" y="110" fill="#c9d1d9">learning   <tspan fill="#00ff88">Java Development</tspan></text>
-    <text x="32" y="138" fill="#c9d1d9">exploring  <tspan fill="#00ff88">GenAI · RAG · Vector Search</tspan></text>
+    <text x="32" y="138" fill="#c9d1d9">exploring  <tspan fill="#00ff88">GenAI · RAG · LangChain</tspan></text>
     <text x="32" y="172" fill="#8b949e">&gt; always shipping<tspan fill="#00ff88">_<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
   </g>
 
