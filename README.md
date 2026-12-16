@@ -96,7 +96,7 @@ print(me.currently)
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/00ff88/Prathmesh-30" alt="Contribution chart" width="95%"/>
+<img src="assets/activity.svg" width="95%" alt="Status"/>
 
 <br/><br/>
 
