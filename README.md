@@ -1,18 +1,117 @@
-# 💫 About Me:
-👨‍💻 About Me<br><br>I’m a Computer Engineering (inforamtion technology )student with a strong foundation in MERN full-stack development and DSA in C++. I started my journey by building web applications end-to-end and gradually developed an interest in data, automation, and intelligent systems.<br><br>Currently, I’m Learning an AI/ML, while continuously improving my engineering fundamentals like system design and scalable architecture.<br><br>I enjoy collaborating on real-world projects, learning from others, and contributing wherever I can add value.<br><br>🤝 I’m Looking to Collaborate On<br><br>Open-source web or data-driven projects<br><br>Lightweight backend systems and APIs<br><br>Beginner-friendly ML / AI projects<br><br>Projects focused on performance, scalability, or clean architecture<br><br>If you’re working on something interesting — feel free to reach out!<br><br>🧠 Currently Learning<br><br>Machine Learning & AI fundamentals<br><br>Applying AI models to existing web projects<br><br>Lightweight Git workflows and clean version control practices<br><br>System Design (scalability, trade-offs, backend architecture)<br><br>🛠️ Tech Stack<br><br>Frontend: React, HTML, CSS, JavaScript<br><br>Backend: Node.js, Express<br><br>Databases: MongoDB, SQL<br><br>Programming: Java, Python, JavaScript<br><br>Tools: Git, GitHub, REST APIs<br><br>Concepts: MERN Stack, DSA, , System Design (learning)<br><br>❓ Ask Me About<br><br>MERN stack development<br><br>c++ DSA fundamentals<br><br>Structuring projects for scalability<br><br>Beginner roadmaps for web development<br><br>🎯 What I’m Working On Now<br><br>Refactoring my existing MERN projects to follow clean architecture<br><br>Introducing AI/ML features into web applications<br><br>Exploring lightweight Git-based collaboration workflows<br><br>Learning how to design systems that scale beyond small projects<br><br>⚡ Fun Fact<br><br>I enjoy breaking down complex systems into simple mental models — whether it’s a web app, a data pipeline, or a system design problem.
+<!-- Header -->
+<div align="center">
 
+```
+██████╗ ██████╗  █████╗ ████████╗██╗  ██╗███╗   ███╗
+██╔══██╗██╔══██╗██╔══██╗╚══██╔══╝██║  ██║████╗ ████║
+██████╔╝██████╔╝███████║   ██║   ███████║██╔████╔██║
+██╔═══╝ ██╔══██╗██╔══██║   ██║   ██╔══██║██║╚██╔╝██║
+██║     ██║  ██║██║  ██║   ██║   ██║  ██║██║ ╚═╝ ██║
+╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝     ╚═╝
+```
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/prathm_3012) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/prathmesh-shirude-28b637342) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prathm1971@gmail.com) 
+### PRATHMESH SHIRUDE · Software Engineer · MERN · Backend · GenAI
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)  ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Prathmesh-30&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Prathmesh-30&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Prathmesh-30&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+[![Profile Views](https://komarev.com/ghpvc/?username=Prathmesh-30&color=00ff88&style=flat-square&label=profile+views)](https://github.com/Prathmesh-30)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prathmesh-shirude-28b637342)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Prathm_3012)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:prathm1971@gmail.com)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Prathmesh-30&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+```python
+class Prathmesh:
+    def __init__(self):
+        self.location       = "Mumbai, India"
+        self.education      = "B.E. Information Technology @ SAKEC (CGPA: 8.12 / 10)"
+        self.status         = "Final-year student · Software Engineer"
+        self.achievement    = "Runner-up, Quasar Hackathon 2024"
+
+        self.languages      = ["JavaScript", "Java", "C++", "Python"]
+        self.backend        = ["Node.js", "Express.js", "REST APIs", "JWT", "MVC"]
+        self.frontend       = ["React.js"]
+        self.databases      = ["MongoDB Atlas", "PostgreSQL", "MySQL", "Atlas Vector Search"]
+        self.genai          = ["RAG", "Embeddings", "Semantic Search"]
+        self.learning       = "Java Development"
+
+        self.currently      = "building full-stack apps and learning Java"
+
+me = Prathmesh()
+print(me.currently)
+# → building full-stack apps and learning Java
+```
+
+---
+
+## Things I've Built
+
+| Project | Stack | What it does |
+|---|---|---|
+| **[Almanet](https://raunaks1.github.io/Almanet/)** | React.js · Supabase · PostgreSQL | Alumni networking platform with events, donations, role-based access and an adapter layer for chat |
+| **[Solace VCS](https://github.com/Prathmesh-30)** | Node.js · Commander.js · SHA-1 | Git-inspired version control CLI with content-addressed storage, 6 commands and a credential scanner |
+| **[Chitarsploit](https://chitasploit.vercel.app/)** | MERN · Cloudinary · RAG | Movie recommender with item-based similarity and natural-language semantic search via Atlas Vector Search |
+
+---
+
+## Currently Learning
+
+<img align="right" src="assets/learning.svg" width="340" alt="Learning Java"/>
+
+- ☕ **Java Development**
+- 🛠 Building full-stack projects with the MERN stack
+
+<br clear="right"/>
+
+---
+
+## Stats
+
+<div align="center">
+
+<a href="https://github.com/Prathmesh-30">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Prathmesh-30&show_icons=true&theme=gotham&hide_border=true&count_private=true" />
+</a>
+<a href="https://github.com/Prathmesh-30">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prathmesh-30&layout=compact&theme=gotham&hide_border=true" />
+</a>
+
+<a href="https://github.com/Prathmesh-30">
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Prathmesh-30&theme=gotham&hide_border=true" />
+</a>
+
+</div>
+
+---
+
+## Achievements
+
+- 🏆 **Runner-up**, Quasar Hackathon 2024 — secure full-stack solution, recognised for technical execution
+- ☁️ **AWS Cloud Foundations** — Amazon Web Services
+- 🎓 **Cisco** certifications: Networking Basics · Introduction to Modern AI · Introduction to Data Science
+
+---
+
+## Activity
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Prathmesh-30&theme=github-compact&hide_border=true&bg_color=0d1117&color=00ff88&line=00ff88&point=ffffff" />
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prathmesh-30/Prathmesh-30/output/github-snake-dark.svg"/>
+  <img alt="snake" src="https://raw.githubusercontent.com/Prathmesh-30/Prathmesh-30/output/github-snake.svg"/>
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+*"Keep building."*
+
+</div>
